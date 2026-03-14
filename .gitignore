@@ -19,3 +19,4 @@ rdoc/
 # Bundler
 .bundle/
 Gemfile.lock
+.rspec_status
